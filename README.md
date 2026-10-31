@@ -11,7 +11,7 @@
 ![Profile Views](https://komarev.com/ghpvc/?username=AdityaKapale007&color=blue)
 
 ## 🚀 About Me
-- 🎓 **1st Year IT Student** at **Pillai College of Engineering**
+- 🎓 **1st Year IT Student** at **Pillai College of Engineering** **I AM NOOB🥲**
 - 💻 Learned **C** in my **1st Semester**
 - ☕ Currently learning **Java** in **2nd Semester**
 - 🔧 Familiar with **Git & GitHub**
