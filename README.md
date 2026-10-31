@@ -4,7 +4,7 @@
 </p>
 
 <h1 align="center"><a href="https://www.linkedin.com/in/adityakapale/" target="_blank" rel="noreferrer">Aditya Kapale</a></h1>
-<h3 align="center">1st Year IT Student | Pillai College of Engineering</h3>
+<h3 align="center">1st Year IT Student | Pillai College of Engineering | I AM NOOB🥲</h3>
 
 ---
 
