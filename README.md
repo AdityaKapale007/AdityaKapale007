@@ -4,24 +4,17 @@
 </p>
 
 <h1 align="center"><a href="https://www.linkedin.com/in/adityakapale/" target="_blank" rel="noreferrer">Aditya Kapale</a></h1>
-<<<<<<< Updated upstream
-<h3 align="center">1st Year IT Student | Pillai College of Engineering | I AM NOOB🥲</h3>
-=======
 <h3 align="center">2nd Year IT Student | Pillai College of Engineering</h3>
->>>>>>> Stashed changes
 
 ---
 
 ![Profile Views](https://komarev.com/ghpvc/?username=AdityaKapale007&color=blue)
 
 ## 🚀 About Me
-<<<<<<< Updated upstream
-- 🎓 **1st Year IT Student** at **Pillai College of Engineering** **I AM NOOB🥲**
-=======
 - 🎓 **2nd Year IT Student** at **Pillai College of Engineering**
->>>>>>> Stashed changes
 - 💻 Learned **C** in my **1st Semester**
-- ☕ Currently learning **Java** in **2nd Semester**
+- ☕ Learned **Java** in **2nd Semester**
+- 🐍 Learned **Python** in **3rd Semester**
 - 🔧 Familiar with **Git & GitHub**
 - 🌐 Attended **Web Development Workshop using Flask**
 - 🚀 Curious learner who enjoys building and exploring new technologies
@@ -30,7 +23,7 @@
 
 ## 🛠️ Tech Stack & Tools
 <p align="left">
-  <img src="https://skillicons.dev/icons?i=c,java,flask,git,github,html,css&theme=dark" />
+  <img src="https://skillicons.dev/icons?i=c,java,flask,git,github,python,html,css&theme=dark" />
 </p>
 
 ---
